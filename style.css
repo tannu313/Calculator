@@ -1,0 +1,101 @@
+body {
+    background-image: url(image.png);
+    background-size: cover; 
+    background-repeat: no-repeat;
+    background-position: center top;
+    background-attachment: fixed;
+    margin: 100px;
+    min-height: 100vh;
+    text-align: center;
+}
+ html, body {
+    margin: 0;
+    padding: 10px;
+    overflow: hidden;
+    height: 100%;
+} 
+.container {
+    width: 100%;
+    max-width: 300px;
+    margin: auto;
+    height: auto;
+    padding: 20px;
+    border: 9px solid #cccccc;
+    border-radius: 50px;
+}
+h1 {
+    margin-bottom: 20px;
+    text-align: center;
+    color: white;
+    font-size: 24px;
+    font-style: italic;
+}
+input {
+    width: 95%;
+    height: 40px;
+    margin-bottom: 10px;
+    padding: 5px;
+    font-size: 18px;
+    border: 2px solid #151002;
+    border-radius: 5px;
+}
+button {
+    width: 22%;
+    height: 40px;
+    margin: 1%;
+    font-size: 18px;
+    border: none;
+    border-radius: 5px;
+    background-color: #9c9e97;
+    color: rgb(16, 16, 16);
+}
+.equal {
+    width: 38%;
+    height: 40px;
+    font-size: 18px;
+    border-radius: 5px;
+    background-color: #0b9919;
+    color: white;
+    text-align: center;
+    
+}
+.equal:hover{
+    background-color: rgb(209, 25, 25);
+}
+.clear {
+    width: 30%;
+    height: 40px;
+    font-size: 18px;
+    border-radius: 5px;
+    background-color: #e01b1b;
+    color: white;
+    text-align: center;
+}
+.clear:hover {
+    background-color: rgb(142, 204, 26);
+}
+button:hover {
+    background-color: rgb(204, 226, 153);
+}
+#display {
+  pointer-events: none;
+  user-select: none;
+  text-align: right;
+  font-size: 20px;
+}
+@media (max-width: 600px) {
+  .calculator {
+    max-width: 90%;
+}
+
+  button {
+    font-size: 18px;
+    padding: 10px;
+  }
+ }
+
+@media (max-width: 400px) {
+  .buttons {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
